@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Manifest theme reference. Compose-only stack (no com.google.android.material),
+        so the style is provided here on top of the framework NoActionBar theme.
+    -->
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0A0E1A</item>
+        <item name="android:statusBarColor">#FF0A0E1A</item>
+        <item name="android:navigationBarColor">#FF0A0E1A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
